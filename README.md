@@ -8,12 +8,14 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 11 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 14 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
+- [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
 
 ## Study for Free
 
@@ -65,6 +67,43 @@
 ### Other
 
 - [Engineering Council](https://www.engc.org.uk/professional-registration) - UK body for CEng, IEng, EngTech and ICTTech registration, awarded through licensed engineering institutions.
+
+## Internships & Co-ops
+
+### EU-wide
+
+- [Erasmus+ Traineeships Abroad](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students) - EU-funded placements of 2 to 12 months for students and recent graduates, arranged via your university.
+- [IAESTE](https://iaeste.org/students) - Paid technical internships in 100+ countries for STEM students, applied for through national committees.
+- [Blue Book Traineeship](https://traineeships.ec.europa.eu/index_en) - Five-month paid traineeships at the European Commission and other EU bodies for university graduates.
+- [CERN Technical Studentship](https://careers.cern/programmes/technical-studentship/) - Paid 4 to 12 month placements for engineering, computing and physics students from member states.
+- [ESA Student Internships](https://www.esa.int/careers/careers/launch-your-career/entry-level-progammes/student-internships) - Three to six month placements for students, preferably at master's level, from ESA member states.
+
+### Germany
+
+- [DAAD RISE](https://www.daad.de/rise/en/) - Research internships in Germany for North American, British and Irish students, and abroad for Germans.
+- [Working While Studying (Jobben neben dem Studium)](https://www.arbeitsagentur.de/bildung/studium/jobben-neben-dem-studium) - Federal Employment Agency rules for Werkstudent jobs and minijobs, including the 20-hour week and pay limits.
+- [Fraunhofer Jobs for Students](https://www.fraunhofer.de/en/jobs-and-career/students1.html) - Student assistant jobs, internships and thesis projects at Fraunhofer applied research institutes.
+- [DLR Students and Doctoral Candidates](https://www.dlr.de/en/careers/your-entry/your-career-level/students-doctoral-candidates) - Internships, theses and student jobs at the German Aerospace Center, open to international applicants.
+
+## Research Programs
+
+### EU-wide
+
+- [MSCA Doctoral Networks](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks) - EU-funded doctoral positions in international networks, open to all nationalities under a mobility rule.
+- [EURAXESS](https://euraxess.ec.europa.eu/) - EU portal for research jobs and funding, with 600+ service centres helping researchers who relocate.
+- [CERN Summer Studentship](https://careers.cern/programmes/summer-studentship/) - Eight to thirteen week placements for physics, engineering and computing students, with a daily allowance.
+- [ELLIS PhD & Postdoc Program](https://ellis.eu/research/phd-postdoc) - Machine learning doctorates with supervisors in two European countries and a six-month research exchange.
+- [REXUS/BEXUS](https://rexusbexus.net/) - Student teams fly their own experiments on sounding rockets and stratospheric balloons from Esrange, Sweden.
+
+### Germany
+
+- [DESY Summer Student Programme](https://summerstudents.desy.de/) - Paid summer research in Hamburg or Zeuthen for physics, computing and engineering undergraduates.
+- [International Max Planck Research Schools](https://www.mpg.de/en/imprs) - Doctoral schools run by Max Planck Institutes with universities, including intelligent systems and computing.
+- [Konrad Zuse Schools of Excellence in AI](https://www.daad.de/en/the-daad/zuse-schools/) - DAAD-run AI graduate schools ELIZA, relAI and SECAI, offering master's and PhD training with mobility grants.
+
+### Switzerland
+
+- [Summer@EPFL](https://summer.epfl.ch/) - Paid summer research fellowships for computer science and electrical engineering students from abroad.
 
 ## Contributing
 
