@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 14 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -16,6 +16,7 @@
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
+- [Scholarships & Funding](#scholarships--funding)
 
 ## Study for Free
 
@@ -104,6 +105,36 @@
 ### Switzerland
 
 - [Summer@EPFL](https://summer.epfl.ch/) - Paid summer research fellowships for computer science and electrical engineering students from abroad.
+
+## Scholarships & Funding
+
+### EU-wide
+
+- [Erasmus Mundus Catalogue](https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en) - EU-supported joint master's degrees taught in several countries, some with scholarships open worldwide.
+- [Erasmus+ Studying Abroad](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/studying-abroad) - EU grants for 2 to 12 months at a partner university, with tuition fees waived at the host.
+
+### Germany
+
+- [DAAD Scholarship Database](https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/) - Searchable list of scholarships from DAAD and other funders for international students and researchers.
+- [Deutschlandstipendium](https://www.deutschlandstipendium.de/deutschlandstipendium/de/services/english/english_node.html) - Merit scholarship of 300 euros a month from private sponsors and the state, open to all nationalities.
+- [BAföG](https://www.xn--bafg-7qa.de/) - State study funding in Germany, generally half grant and half interest-free loan; some foreigners qualify.
+- [StipendiumPlus](https://stipendiumplus.de/) - Joint portal of the 13 state-funded scholarship foundations for students and doctoral candidates.
+
+### Netherlands
+
+- [NL Scholarship](https://www.studyinnl.org/finances/nl-scholarship) - Grant of 5,000 euros for non-EEA students in the first year of a Dutch bachelor's or master's.
+
+### France
+
+- [France Excellence Eiffel Scholarship](https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program) - Scholarship for international master's and PhD students; applications are submitted by French institutions.
+
+### Switzerland
+
+- [Swiss Government Excellence Scholarships](https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships) - Monthly stipend for foreign researchers with a master's degree to do research at Swiss universities.
+
+### Nordics
+
+- [SI Scholarship for Global Professionals](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) - Covers tuition, living costs and travel for master's study in Sweden for professionals from 34 countries.
 
 ## Contributing
 
