@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -135,6 +136,33 @@
 ### Nordics
 
 - [SI Scholarship for Global Professionals](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) - Covers tuition, living costs and travel for master's study in Sweden for professionals from 34 countries.
+
+## Competitions
+
+### EU-wide
+
+- [Shell Eco-marathon](https://www.shellecomarathon.com/programme.html) - Student teams build energy-efficient vehicles; the 2027 European event takes place at Silesia Ring, Poland.
+- [European Rover Challenge](https://roverchallenge.eu/) - Space robotics competition in Kraków, Poland, where student teams test their planetary rovers on site.
+- [European Rocketry Challenge (EuRoC)](https://euroc.pt/) - Rocket launch competition in Portugal for European university teams, judged on flight and design.
+- [CASSINI Hackathons](https://www.cassini.eu/hackathons/) - Weekend hackathons across EU countries for apps using Copernicus and Galileo data, with prizes and mentoring.
+
+### Germany
+
+- [Formula Student Germany](https://www.formulastudent.de/) - Design competition at Hockenheim where student teams build and race combustion, electric and driverless cars.
+- [Falling Walls Lab](https://falling-walls.com/lab) - Three-minute research pitch contest for students and early-career researchers, with a finale in Berlin.
+
+### Switzerland
+
+- [European Hyperloop Week](https://www.hyperloopweek.com/) - Competition where university teams present hyperloop pods to judges; the 2027 edition is in Zurich.
+
+### Nordics
+
+- [Junction](https://www.hackjunction.com/) - Free 48-hour hackathon in Espoo, Finland, with travel grants for some participants from abroad.
+
+### Other
+
+- [Formula Student Spain](https://www.formulastudent.es/) - University racing car competition held at the Circuit de Barcelona-Catalunya near Barcelona.
+- [Robotour](https://robotika.cz/competitions/robotour/en) - Czech contest for autonomous outdoor robots that navigate park roads, with extra points for payloads.
 
 ## Contributing
 
