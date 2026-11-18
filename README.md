@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 18 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -163,6 +164,35 @@
 
 - [Formula Student Spain](https://www.formulastudent.es/) - University racing car competition held at the Circuit de Barcelona-Catalunya near Barcelona.
 - [Robotour](https://robotika.cz/competitions/robotour/en) - Czech contest for autonomous outdoor robots that navigate park roads, with extra points for payloads.
+
+## Professional Bodies
+
+### EU-wide
+
+- [Engineers Europe (formerly FEANI)](https://www.engineerseurope.com/) - Federation of national engineering associations, founded in 1951, that runs the EUR ING register.
+- [IEEE Region 8](https://ieeer8.org/) - Covers Europe, the Middle East and Africa, with 80+ sections and university student branches.
+
+### Germany
+
+- [VDI (Association of German Engineers)](https://www.vdi.de/mitgliedschaft) - Reduced-fee student membership with events, career advice and local groups across Germany.
+- [VDE (Association for Electrical, Electronic & Information Technologies)](https://www.vde.com/en/membership) - Junior membership for students up to age 30, with free entry to many events and access to university groups.
+- [Gesellschaft für Informatik (German Informatics Society)](https://gi.de/mitgliedschaft) - Student membership with regional and university groups, event discounts and access to journals.
+
+### Netherlands
+
+- [KIVI (Royal Netherlands Society of Engineers)](https://kivi.nl/en) - Student and young engineer communities, about 50 specialist departments, events and a chartered title.
+
+### France
+
+- [IESF (Ingénieurs et scientifiques de France)](https://www.iesf.fr/) - Federation of alumni, regional and technical engineering associations; runs a national survey of engineers.
+
+### Switzerland
+
+- [Swiss Engineering STV](https://www.swissengineering.ch/de) - Network of engineers and architects in Switzerland with salary data, mentoring and EUR ING and REG seals.
+
+### Nordics
+
+- [Sveriges Ingenjörer (Engineers of Sweden)](https://www.sverigesingenjorer.se/in-english/) - Swedish union and network for graduate engineers, with student membership and salary statistics.
 
 ## Contributing
 
