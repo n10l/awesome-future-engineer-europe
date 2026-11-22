@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 20 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 22 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -193,6 +194,29 @@
 ### Nordics
 
 - [Sveriges Ingenjörer (Engineers of Sweden)](https://www.sverigesingenjorer.se/in-english/) - Swedish union and network for graduate engineers, with student membership and salary statistics.
+
+## Jobs & Careers
+
+### EU-wide
+
+- [EURES](https://eures.europa.eu/index_en) - European job mobility portal run by the European Labour Authority, with job search and EURES advisers.
+- [EU Careers](https://eu-careers.europa.eu/index_en) - Jobs and traineeships at EU institutions, including EPSO competitions and contract staff roles.
+- [Europass](https://europass.europa.eu/en) - Free EU tools for CVs, cover letters, digital credentials and comparing qualifications across Europe.
+- [ESA Graduate Trainee Programme](https://www.esa.int/careers/careers/launch-your-career/entry-level-progammes/esa-graduate-trainee-programme) - One-year placements, extendable to two, for recent master's graduates from ESA member states.
+
+### Germany
+
+- [Federal Employment Agency Job Search (Jobsuche)](https://www.arbeitsagentur.de/jobsuche/) - Official job board with separate searches for jobs, apprenticeships and internships across Germany.
+- [Make it in Germany](https://www.make-it-in-germany.com/en/) - Federal government portal for international skilled workers on visas, job search and living in Germany.
+- [service.bund.de Job Search](https://service.bund.de/Content/DE/Stellen/Suche/Formular.html) - Official portal for public sector jobs and training places at federal, state and municipal level.
+
+### Switzerland
+
+- [Job-Room](https://www.job-room.ch/home/job-seeker) - Vacancy search of the Swiss public employment service, reached via SECO's arbeit.swiss portal.
+
+### Nordics
+
+- [Workindenmark](https://www.workindenmark.dk/) - Danish public job service for international candidates, with English job listings and EURES advisers.
 
 ## Contributing
 
