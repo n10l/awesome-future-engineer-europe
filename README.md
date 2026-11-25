@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 24 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -217,6 +218,22 @@
 ### Nordics
 
 - [Workindenmark](https://www.workindenmark.dk/) - Danish public job service for international candidates, with English job listings and EURES advisers.
+
+## Communities & Channels
+
+### EU-wide
+
+- [BEST (Board of European Students of Technology)](https://best.eu.org/) - Student network with local groups at technical universities in 30+ countries, running courses and events.
+- [Erasmus Student Network (ESN)](https://esn.org/) - Network of student associations at 1,000+ universities in 42 countries that support exchange students.
+- [European Youth Portal](https://youth.europa.eu/home_en) - EU portal on opportunities for young people, including volunteering, DiscoverEU and going abroad.
+
+### Germany
+
+- [VDI Young Engineers](https://www.vdi.de/netzwerke-community/netzwerke/young-engineers) - Network for students and young professionals with 50+ local teams, meetups and coaching.
+- [VDE Young Net](https://www.vde.com/de/vde-youngnet) - Network for members up to age 35, with university groups, excursions and technical events.
+- [bonding Studierendeninitiative](https://www.bonding.de/) - Student-run initiative holding free career fairs, workshops and excursions in nine German university cities.
+- [AI Grid](https://ai-grid.org/) - Federally funded network that connects AI master's and PhD students in Germany through mentoring and events.
+- [Chaos Computer Club (CCC)](https://www.ccc.de/en/) - Hacker association with local groups across Germany that runs the annual Chaos Communication Congress.
 
 ## Contributing
 
