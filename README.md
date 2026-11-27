@@ -8,7 +8,9 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+
+<p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
 ## Contents
 
