@@ -8,7 +8,7 @@
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
-<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 29 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -236,6 +237,32 @@
 - [bonding Studierendeninitiative](https://www.bonding.de/) - Student-run initiative holding free career fairs, workshops and excursions in nine German university cities.
 - [AI Grid](https://ai-grid.org/) - Federally funded network that connects AI master's and PhD students in Germany through mentoring and events.
 - [Chaos Computer Club (CCC)](https://www.ccc.de/en/) - Hacker association with local groups across Germany that runs the annual Chaos Communication Congress.
+
+## For International Students
+
+### EU-wide
+
+- [Study in Europe](https://education.ec.europa.eu/study-in-europe) - European Commission guide to higher education in the 33 Erasmus+ countries, with practical tips.
+- [EU Immigration Portal](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal_en) - Country-by-country rules on visas and residence for students, researchers and EU Blue Card workers.
+
+### Germany
+
+- [Study in Germany](https://www.study-in-germany.com/en/) - DAAD portal on degree programmes, admission, visas, funding and student life in Germany.
+- [uni-assist](https://www.uni-assist.de/en/) - Checks international applicants' certificates for about 180 German universities; handling fees apply.
+- [DW Learn German](https://learngerman.dw.com/en/overview) - Free German courses from Deutsche Welle for levels A1 to C1, with a placement test and vocabulary trainer.
+- [anabin](https://anabin.kmk.org/cms/public/startseite) - KMK database showing how foreign degrees and institutions are classified in the German system.
+
+### Netherlands
+
+- [Study in NL](https://www.studyinnl.org/) - Nuffic portal on English-taught programmes, scholarships, admission and housing in the Netherlands.
+
+### France
+
+- [Campus France](https://www.campusfrance.org/en) - National agency for international students in France, with a programme catalogue and application help.
+
+### Nordics
+
+- [Study in Sweden](https://studyinsweden.se/) - Swedish Institute guide for international students on programmes, applications, costs and scholarships.
 
 ## Contributing
 
