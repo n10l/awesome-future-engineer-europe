@@ -6,7 +6,7 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
-<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-us#readme">🇺🇸 US</a> &nbsp;·&nbsp; <b>🇪🇺 Europe</b></p>
+<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-india#readme">🇮🇳 India</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-us#readme">🇺🇸 US</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-uk#readme">🇬🇧 UK</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-canada#readme">🇨🇦 Canada</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-australia#readme">🇦🇺 Australia</a> &nbsp;·&nbsp; <b>🇪🇺 Europe</b> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-asia#readme">🌏 Asia</a></p>
 
 > What engineering students in Europe need beyond the degree, with a focus on Germany: free courses, Erasmus+, DAAD, internships, research programs and competitions.
 
