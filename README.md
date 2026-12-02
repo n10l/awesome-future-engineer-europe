@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -267,6 +268,13 @@
 ### Nordics
 
 - [Study in Sweden](https://studyinsweden.se/) - Swedish Institute guide for international students on programmes, applications, costs and scholarships.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
